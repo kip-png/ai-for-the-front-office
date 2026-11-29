@@ -9,7 +9,7 @@ A worked example of a first job with one small shop, and my plan for a one-hour 
 
 ## The idea behind both
 
-Most small shops do not need an AI strategy. They need one job to stop eating the week. So I start with a single task the owner already does by hand, build it with them on their own material, and leave a written procedure that staff can follow without me.
+Most small shops do not need tech jargon or a six-month AI strategy. They need one painful job to stop eating the week. I listen first, break down the bottleneck, build a plain-English workflow with the owner on their real material, and hand over a one-page playbook their staff can run without me.
 
 Three rules run through everything here:
 
